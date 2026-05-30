@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "name": "Andrik Game Zone",
+    "slug": "mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/andrik/logo.png",
+    "scheme": "mobile",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "backgroundColor": "#060813",
+    "splash": {
+      "image": "./assets/andrik/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#060813"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.andrikgamezone.app",
+      "infoPlist": {
+        "UIBackgroundModes": ["audio", "fetch", "remote-notification"]
+      }
+    },
+    "android": {
+      "package": "com.andrikgamezone.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/andrik/logo.png",
+        "backgroundColor": "#060813"
+      },
+      "permissions": [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        "android.permission.VIBRATE",
+        "android.permission.USE_FULL_SCREEN_INTENT",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.POST_NOTIFICATIONS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/andrik/logo.png"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "origin": "https://replit.com/"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/andrik/logo.png",
+          "color": "#31d5c7",
+          "sounds": ["./assets/sounds/alarm.wav"],
+          "androidMode": "default",
+          "androidCollapsedTitle": "Andrik Game Zone"
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": false
+        }
+      ],
+      "expo-font",
+      "expo-image-picker"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
